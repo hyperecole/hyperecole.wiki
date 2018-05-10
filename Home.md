@@ -1,1 +1,1 @@
-Bienvenue sur le wiki d'hyperecole!
+Bienvenue sur le wiki d'Hyperecole!
